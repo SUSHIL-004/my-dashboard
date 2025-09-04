@@ -1,0 +1,45 @@
+.card{
+    width: 400px;
+    /* border: 2px solid black; */
+    border-radius: 25px;
+    padding: 10px;
+    margin: 10px;
+    background-color: bisque;
+    /* transition: 1s; */
+    box-shadow: 5px 6px 8px rgb(116, 65, 3);
+}
+
+.card:hover{
+box-shadow: 8px 9px 10px rgb(130, 3, 39);
+}
+
+img{
+    width: 100%;
+    border-radius: 25px;
+}
+
+img:hover{
+    box-shadow: 3px 4px 5px rgb(222, 137, 32);
+}
+
+#pets{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 10px;
+    background-image:linear-gradient(rgba(155, 12, 237, 0.5), rgb(255 255 0 / 0.5)), url(ntr2.avif);
+    border-radius: 25px;
+}
+
+h2{
+    color: #2e210b;
+}
+
+span{
+    color: #87570b;
+    text-decoration:underline;
+}
+
+h1{
+    color: rgb(103, 45, 3);
+    text-align: center;
+}

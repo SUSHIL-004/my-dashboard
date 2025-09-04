@@ -1,0 +1,80 @@
+body{
+    background:
+  radial-gradient(ellipse at top, #e66465, transparent),
+  radial-gradient(ellipse at bottom, #4d9f0c, transparent);
+    background-size: cover;
+    border-radius: 50px;
+}
+#birds{
+    display: flex;
+    justify-content:space-evenly;
+    padding: 10px;
+    background-image:linear-gradient(rgba(155, 12, 237, 0.5), rgb(255 255 0 / 0.5)), url(ntr2.avif);
+    border-radius: 25px;
+}
+
+.Bird{
+    width: 400px;
+    border: 2px solid black;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 25px;
+    background-color: bisque;
+    box-shadow: 5px 6px 8px rgb(116, 65, 3);
+}
+
+.Bird:hover{
+box-shadow: 8px 9px 10px rgb(130, 3, 39);
+}
+
+
+@media(max-width:375px){
+    #pets{
+        flex-wrap: wrap;
+    }
+    #birds{
+        flex-wrap: wrap;
+    }
+}
+
+#red{
+    color:brown;
+    font-weight: bolder;
+    text-align: right;
+    text-decoration: line-through;
+}
+
+h3,h4{
+    text-align: center;
+    color: brown;
+}
+
+h4{
+    text-decoration: underline;
+}
+
+p{
+    text-align:justify;
+    color: rgb(107, 24, 93);
+}
+
+p:hover{
+    box-shadow: 3px 4px 5px rgb(107, 24, 93);
+    border-radius: 10px;
+}
+
+h3:hover{
+    box-shadow: 3px 4px 5px brown;
+    border-radius: 10px;
+}
+
+h4:hover{
+    box-shadow: 3px 4px 5px brown;
+    border-radius: 10px;
+}
+
+title{
+    font-weight: bold;
+    color: green;
+}
+
